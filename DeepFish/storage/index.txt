@@ -1,0 +1,21 @@
+DeepFish storage/  --  archive, not part of the program
+==========================================================
+Nothing in this folder is #Included by DeepFish.ahk. It only keeps code that was
+taken out of the downloaded script (DeepFish BETA v1.2.0).
+
+removed/FirstRunAutoSubscribe.ahk
+    First-run gate that said "This will Auto-Subscribe you to the channel", opened
+    youtube.com/@yatoark?sub_confirmation=1, then blindly clicked the centre of the
+    active window and sent Tab,Tab,Enter,Enter. Removed along with its call
+    (gosub, FirstRunGate). The Settings.ini key Meta/FirstRunDone is now unused.
+
+removed/AutoUpdater.ahk
+    DFCheckForUpdate / DFInstallUpdate / DFUpdateManual / DFVersionNewer.
+    Fetched version.txt and the new .ahk from raw.githubusercontent.com/yatonomacro/DeepFish
+    and overwrote the running script. Removed along with its start timer
+    (SetTimer, DFCheckForUpdate, -1200).
+
+Notes
+    - The script header says "License: Unlicensed" (no license granted), so check with the
+      author before redistributing or opening a pull request.
+    - Network use that remains: only the optional Discord webhook you configure yourself.
