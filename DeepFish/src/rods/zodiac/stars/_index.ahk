@@ -1,0 +1,19 @@
+﻿; src/rods/zodiac/stars: parts in original source order
+#Include %A_ScriptDir%\src\rods\zodiac\stars\swlog\01_SwLog.ahk
+#Include %A_ScriptDir%\src\rods\zodiac\stars\swlog\02_SwNow.ahk
+#Include %A_ScriptDir%\src\rods\zodiac\stars\swlog\03_SwFightReset.ahk
+#Include %A_ScriptDir%\src\rods\zodiac\stars\swlog\04_SwScan.ahk
+#Include %A_ScriptDir%\src\rods\zodiac\stars\swlog\05_SwStarsRead.ahk
+#Include %A_ScriptDir%\src\rods\zodiac\stars\swstarfind\06_SwStarFind.ahk
+#Include %A_ScriptDir%\src\rods\zodiac\stars\swstarfind\07_SwBarScan.ahk
+#Include %A_ScriptDir%\src\rods\zodiac\stars\swstarfind\08_SwFrameCov.ahk
+#Include %A_ScriptDir%\src\rods\zodiac\stars\swstarfind\09_SwFit.ahk
+#Include %A_ScriptDir%\src\rods\zodiac\stars\swstarfind\10_SwDarkTest.ahk
+#Include %A_ScriptDir%\src\rods\zodiac\stars\swslotsscan\11_SwSlotsScan.ahk
+#Include %A_ScriptDir%\src\rods\zodiac\stars\swslotsscan\12_SwClickStep.ahk
+#Include %A_ScriptDir%\src\rods\zodiac\stars\swslotsscan\13_SwOverride.ahk
+#Include %A_ScriptDir%\src\rods\zodiac\stars\swslotsscan\14_SwDoClick.ahk
+#Include %A_ScriptDir%\src\rods\zodiac\stars\swslotsscan\15_SwPressTick.ahk
+#Include %A_ScriptDir%\src\rods\zodiac\stars\swrecover\16_SwRecover.ahk
+#Include %A_ScriptDir%\src\rods\zodiac\stars\swrecover\17_SwTplScore.ahk
+#Include %A_ScriptDir%\src\rods\zodiac\stars\swrecover\18_SwTip.ahk
